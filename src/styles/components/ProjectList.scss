@@ -1,0 +1,84 @@
+.projects-controls{
+  transform: translateY(-50px);
+  margin:10px;
+  width: fit-content;
+  border-radius: 5px;
+  border:1px solid $c-darkgrey;
+  padding:5px;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+  margin-bottom: 30px;
+
+  @media screen and (max-width: $screen-sm) {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card {
+    background: $c-white;
+    border-radius: 10px;
+    border: 2px solid $c-lightgrey;
+    padding: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+
+    &:hover {
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+      transform: translateY(-2px);
+    }
+
+    h3 {
+      margin: 0 0 10px;
+      font-size: 20px;
+      color: $text-color;
+
+      @media screen and (max-width: $screen-sm) {
+        font-size: 26px;
+      }
+    }
+
+    p {
+      font-size: 14px;
+      color: #666;
+
+      @media screen and (max-width: $screen-sm) {
+        font-size: 18px;
+      }
+    }
+  }
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  span {
+    font-size: 16px;
+
+    @media screen and (max-width: $screen-sm) {
+      font-size: 20px;
+    }
+  }
+
+  button {
+    background: $c-lightgreen;
+    border-radius: 5px;
+    padding: 6px 12px;
+    transition: 0.3s;
+    border: none;
+
+    &:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    &:hover:not(:disabled) {
+      background: $c-green;
+    }
+  }
+}

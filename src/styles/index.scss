@@ -1,0 +1,34 @@
+// settings
+@import "settings/colors";
+@import "settings/fonts";
+@import "settings/variables";
+
+// mixins
+@import "tools/mixins";
+@import "tools/functions";
+
+// generic
+@import "generic/base";
+@import "generic/reset";
+
+// elements
+// your files here
+
+// components
+@import "components/login";
+@import "components/CreateProject";
+@import "components/ProjectList";
+@import "components/mainpage";
+@import "components/ProjectPage";
+@import "components/TaskPage";
+@import "components/ProfilePage";
+@import "components/CreateTask";
+
+//utilities
+@import "utilities/spacing";
+@import "utilities/themes";
+@import "utilities/backgrounds";
+@import "utilities/texts";
+@import "utilities/list-styles";
+
+

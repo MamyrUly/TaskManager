@@ -1,0 +1,122 @@
+
+.login-container{
+  width: 1300px;
+  margin: 0 auto;
+  display:flex;
+  padding-top:100px;
+  position:relative;
+
+  .login-left-part-photo{
+    width:50%;
+
+    @media screen and (max-width:$screen-md){
+      display: none;
+    }
+
+  }
+  .login-component{
+    width:50%;
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+
+    @media screen and (max-width:$screen-md){
+      width:100%;
+      align-self:center;
+    }
+    .login-inputs{
+      background-color: $c-white;
+      width: 90%;
+      border-radius: 10px;
+      border: 2px solid $c-lightgrey;
+      padding: 20px;
+
+      font-size: 30px;
+
+      @media screen and (max-width:$screen-md){
+        max-width: 50%;
+        font-size: 50px;
+      }
+      @media screen and (max-width:$screen-sm){
+        max-width: 80%;
+        font-size: 70px;
+      }
+
+      .login-p{
+        text-align: center;
+      }
+      .form-group{
+        margin-top:25px;
+        font-size: 20px;
+        display:flex;
+        flex-direction: column;
+        position: relative;
+
+        @media screen and (max-width:$screen-sm){
+          font-size: 40px;
+          margin-top:40px;
+        }
+        input{
+          font-size: 18px;
+          margin: 5px;
+          background-color: $c-lightgrey;
+          padding:5px;
+          width: 100%;
+          border-radius: 5px;
+          @media screen and (max-width:$screen-sm){
+            font-size: 30px;
+          }
+        }
+        .error-inputs{
+          color:$c-lightcoral;
+          font-size: 15px;
+          margin-left:7px;
+          position: absolute;
+          bottom:-15px;
+          @media screen and (max-width:$screen-sm){
+            font-size: 25px;
+            bottom:-25px;
+          }
+        }
+      }
+
+      .forget-password-button{
+        float: right;
+        text-decoration: underline;
+        @media screen and (max-width:$screen-sm){
+          font-size: 30px;
+        }
+
+      }
+
+      button{
+        margin-top:30px;
+        background-color: $c-lightgreen;
+        border-radius: 5px;
+        padding:5px 15px;
+        color:black;
+        transition: 0.4s;
+        &:active{
+          background-color: $c-green;
+        }
+
+        &:last-child{
+          font-size: 15px;
+          background-color: transparent;
+          padding-right:0;
+          &:hover{
+            transform: scale(1.1);
+          }
+
+          @media screen and (max-width:$screen-sm){
+            font-size: 30px;
+          }
+
+        }
+      }
+
+
+    }
+  }
+}

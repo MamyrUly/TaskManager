@@ -1,0 +1,23 @@
+// fonts
+$font-family-primary: 'Inter', sans-serif;
+
+// break-points
+$screen-xs: 390px;
+$screen-xs-min: $screen-xs;
+$screen-sm: 768px;
+$screen-sm-min: $screen-sm;
+$screen-md: 992px;
+$screen-md-min: $screen-md;
+$screen-lg: 1200px;
+$screen-lg-min: $screen-lg;
+$screen-lg-max: 1440px;
+$screen-xs-max: ($screen-sm-min - 1);
+$screen-sm-max: ($screen-md-min - 1);
+$screen-md-max: ($screen-lg-min - 1);
+
+
+$primary-color: $c-4caf50;
+$secondary-color: #f0f0f0;
+$error-color: #e57373;
+$text-color: #333;
+$border-radius: 6px;
